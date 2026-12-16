@@ -1,0 +1,40 @@
+{
+  "name": "cross-agent-plugin",
+  "version": "0.1.0",
+  "description": "Use Codex, Claude Code or Gemini CLI from each other for a second-opinion code review, through their own headless modes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "cross-agent": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "code-review",
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "second-opinion",
+    "ai-agents"
+  ]
+}

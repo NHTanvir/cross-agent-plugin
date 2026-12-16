@@ -1,0 +1,5 @@
+{
+  "name": "cross-agent",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [{ "name": "cross-agent", "source": "./", "description": "Second-opinion reviews from Codex or Gemini CLI" }]
+}
