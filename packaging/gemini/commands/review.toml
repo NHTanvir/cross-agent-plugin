@@ -1,0 +1,2 @@
+description = "Second-opinion review of the current changes by Claude Code or Codex CLI"
+prompt = "Run `cross-agent review {{args}}` in the project folder and show the findings table. It is read-only. If it fails, show the error as printed."

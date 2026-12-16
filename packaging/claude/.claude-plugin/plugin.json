@@ -1,0 +1,7 @@
+{
+  "name": "cross-agent",
+  "version": "0.1.0",
+  "description": "Ask Codex or Gemini CLI for a second-opinion review of your changes.",
+  "author": { "name": "NHTanvir" },
+  "license": "MIT"
+}
